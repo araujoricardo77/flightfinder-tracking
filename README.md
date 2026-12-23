@@ -1,0 +1,35 @@
+# Flight Finder – Rastreador para Windows
+
+Programa que fica perto do relógio do Windows, lê o Microsoft Flight Simulator 2020 ou 2024 (pela SimConnect) e registra os seus voos sozinho no [Flight Finder](https://rfa-personal-flightfinder.beta.agro.rocks/): a saída do portão, a decolagem, o pouso, a chegada, o toque no pouso e o caminho voado.
+
+## Baixar
+
+Clique em **[FlightFinderRastreador-win-x64.zip](FlightFinderRastreador-win-x64.zip)** e depois no botão de download (a setinha à direita).
+
+Link direto, o mesmo do botão **Baixar o rastreador** do app:
+https://github.com/araujoricardo77/flightfinder-tracking/raw/main/FlightFinderRastreador-win-x64.zip
+
+## Instalar
+
+1. Descompacte o .zip numa pasta sua (por exemplo, `Documentos\FlightFinder`).
+2. Dê dois cliques em `FlightFinderRastreador.exe`. Não precisa instalar nada.
+3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo** (o programa não tem assinatura paga).
+4. O rastreador precisa da `SimConnect.dll`, que vem com o SDK do MSFS: no simulador, ligue o Modo de desenvolvedor e use **Help › SDK Installer**.
+5. Toque em **Parear** e autorize o computador no Flight Finder, entrando com a sua conta.
+
+O guia completo está no app, em **Documentação › Rastreador para Windows**.
+
+Precisa do Windows 10 ou 11 de 64 bits. Não funciona no Xbox nem no PS5.
+
+## Versões
+
+| Versão | Data       | O que mudou |
+| ------ | ---------- | ----------- |
+| 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo. |
+| 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste. |
+
+Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.1.0 é:
+
+```
+fc8c4ce5a8d484e730ce9436145de4bf2fe9636fae26dde7b3ad8d3eefb8ad80
+```
