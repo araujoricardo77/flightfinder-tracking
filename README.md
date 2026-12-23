@@ -25,11 +25,12 @@ Precisa do Windows 10 ou 11 de 64 bits. Não funciona no Xbox nem no PS5.
 
 | Versão | Data       | O que mudou |
 | ------ | ---------- | ----------- |
+| 1.2.0  | 23/12/2026 | Meus cenários: lê os pacotes da pasta Community do MSFS (ao abrir, uma vez por dia e pelo menu **Ler os meus cenários agora**) e manda ao site só os códigos ICAO, para o filtro e a marca de cenário. Pode desligar em Configurações. |
 | 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo. |
 | 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste. |
 
-Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.1.0 é:
+Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.2.0 é:
 
 ```
-fc8c4ce5a8d484e730ce9436145de4bf2fe9636fae26dde7b3ad8d3eefb8ad80
+a29fce2e6750627a7a00898f9736b8de95575f1a6d9992a822e7e3cc0f388d58
 ```
