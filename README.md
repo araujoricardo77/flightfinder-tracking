@@ -11,8 +11,8 @@ https://github.com/araujoricardo77/flightfinder-tracking/raw/main/FlightFinderRa
 
 ## Instalar
 
-1. Descompacte o .zip numa pasta sua (por exemplo, `Documentos\FlightFinder`).
-2. Dê dois cliques em `FlightFinderRastreador.exe`. Não precisa instalar nada.
+1. Descompacte o .zip numa pasta sua (por exemplo, `Documentos\FlightFinder`). Desde a versão 1.3.0 vem uma pasta com o `.exe` e muitos arquivos `.dll`: deixe tudo junto.
+2. Dê dois cliques em `FlightFinderRastreador.exe`, dentro da pasta. Não precisa instalar nada.
 3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo** (o programa não tem assinatura paga).
 4. O rastreador precisa da `SimConnect.dll`, que vem com o SDK do MSFS: no simulador, ligue o Modo de desenvolvedor e use **Help › SDK Installer**.
 5. Toque em **Parear** e autorize o computador no Flight Finder, entrando com a sua conta.
@@ -21,16 +21,25 @@ O guia completo está no app, em **Documentação › Rastreador para Windows**.
 
 Precisa do Windows 10 ou 11 de 64 bits. Não funciona no Xbox nem no PS5.
 
+## Atualizar
+
+1. Clique com o botão direito no ícone do rastreador (perto do relógio) e escolha **Sair**.
+2. Descompacte o .zip novo por cima da pasta antiga (escolha **Substituir**). Vindo da 1.2.0 ou antes, pode apagar o `.exe` antigo e usar uma pasta nova.
+3. Abra o `FlightFinderRastreador.exe`. O pareamento continua; não precisa parear de novo.
+
+Se o antivírus acusar o rastreador, é alarme falso (o programa não tem assinatura paga): restaure o arquivo da quarentena e crie uma exceção para a pasta. A 1.3.0 vem em pasta justamente para isso acontecer bem menos: 218 dos 221 arquivos levam a assinatura da Microsoft.
+
 ## Versões
 
-| Versão | Data       | O que mudou |
-| ------ | ---------- | ----------- |
-| 1.2.0  | 23/12/2026 | Meus cenários: lê os pacotes da pasta Community do MSFS (ao abrir, uma vez por dia e pelo menu **Ler os meus cenários agora**) e manda ao site só os códigos ICAO, para o filtro e a marca de cenário. Pode desligar em Configurações. |
-| 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo. |
-| 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste. |
+| Versão | Data       | O que mudou                                                                                                                                                                                                                                                                                                                      |
+| ------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.3.0  | 23/12/2026 | Vem em pasta (menos alarme falso de antivírus). Avisa quando sai versão nova. A janela mostra qual voo de Meus voos o site acha que você está voando e ganha o botão **Ler os meus cenários**. A posição ao vivo leva o destino do plano do SimBrief. O voo vai com o ponto exato do toque, para o **Pouso em detalhe** do site. |
+| 1.2.0  | 23/12/2026 | Meus cenários: lê os pacotes da pasta Community do MSFS (ao abrir, uma vez por dia e pelo menu **Ler os meus cenários agora**) e manda ao site só os códigos ICAO, para o filtro e a marca de cenário. Pode desligar em Configurações.                                                                                           |
+| 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo.                                                                                                                                                                                                                                  |
+| 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste.                                                                                                                                                                                                                            |
 
-Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.2.0 é:
+Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.3.0 é:
 
 ```
-a29fce2e6750627a7a00898f9736b8de95575f1a6d9992a822e7e3cc0f388d58
+59b3b181f1587bb6f7e91b63fa3a28e0f9bf57138e3c3ebbd660ea5d51cb899a
 ```
