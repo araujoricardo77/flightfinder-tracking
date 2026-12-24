@@ -33,13 +33,14 @@ Se o antivírus acusar o rastreador, é alarme falso (o programa não tem assina
 
 | Versão | Data       | O que mudou                                                                                                                                                                                                                                                                                                                      |
 | ------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.4.0  | 24/12/2026 | Diagnóstico: ao abrir, a cada 5 minutos e logo depois de um erro, manda ao site como está (versão, SimConnect, fila, voo em andamento, Windows, pasta Community e os últimos 20 erros, só o texto). No site, **Rastreador › Diagnóstico** mostra as verificações com o que fazer.                                                |
 | 1.3.0  | 23/12/2026 | Vem em pasta (menos alarme falso de antivírus). Avisa quando sai versão nova. A janela mostra qual voo de Meus voos o site acha que você está voando e ganha o botão **Ler os meus cenários**. A posição ao vivo leva o destino do plano do SimBrief. O voo vai com o ponto exato do toque, para o **Pouso em detalhe** do site. |
 | 1.2.0  | 23/12/2026 | Meus cenários: lê os pacotes da pasta Community do MSFS (ao abrir, uma vez por dia e pelo menu **Ler os meus cenários agora**) e manda ao site só os códigos ICAO, para o filtro e a marca de cenário. Pode desligar em Configurações.                                                                                           |
 | 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo.                                                                                                                                                                                                                                  |
 | 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste.                                                                                                                                                                                                                            |
 
-Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.3.0 é:
+Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.4.0 é:
 
 ```
-59b3b181f1587bb6f7e91b63fa3a28e0f9bf57138e3c3ebbd660ea5d51cb899a
+d29283ef91897053f74c1d0a3035fd3980e7a14f5e0946ea464c9867ae35b5e5
 ```
