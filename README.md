@@ -23,7 +23,7 @@ Precisa do Windows 10 ou 11 de 64 bits. Não funciona no Xbox nem no PS5.
 
 ## Atualizar
 
-1. Clique com o botão direito no ícone do rastreador (perto do relógio) e escolha **Sair**. Prefira atualizar fora de um voo (a 1.5.0 aguenta a troca no meio do voo; as anteriores perdem a origem).
+1. Clique com o botão direito no ícone do rastreador (perto do relógio) e escolha **Sair**. Prefira atualizar fora de um voo (desde a 1.5.0 ele aguenta a troca no meio do voo; as anteriores perdem a origem).
 2. Descompacte o .zip novo por cima da pasta antiga (escolha **Substituir**). Vindo da 1.2.0 ou antes, pode apagar o `.exe` antigo e usar uma pasta nova.
 3. Abra o `FlightFinderRastreador.exe`. O pareamento continua; não precisa parear de novo.
 
@@ -33,6 +33,7 @@ Se o antivírus acusar o rastreador, é alarme falso (o programa não tem assina
 
 | Versão | Data       | O que mudou                                                                                                                                                                                                                                                                                                                      |
 | ------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.6.0  | 25/12/2026 | Caixa-preta: o voo vai ao site com as leituras do avião em todas as fases (velocidade, altitude, razão, flaps, trem, luzes, piloto automático, vento, força G…); no site, o voo ganha a caixa-preta, o boletim por fase, a nota da aproximação e do táxi e o vídeo do voo. Leitura que o avião não fornece aparece como **Não disponível** e não conta na nota. Avisos falados (250 nós abaixo de 10.000 pés, inclinação, aproximação não estabilizada, trem), que desligam em **Configurações…**. Conferência antes de decolar (avião, combustível, peso e matrícula contra a reserva ou o SimBrief). Pergunta de onde o voo saiu quando abre com o avião no ar. Janela e avisos na língua escolhida no site (português, inglês, espanhol ou árabe). |
 | 1.5.0  | 25/12/2026 | Voo retomado: guarda o voo a cada 20 segundos e, se o rastreador fechar no meio do voo (sair, atualizar, Windows reiniciar ou simulador fechar), continua de onde parou ao ser aberto de novo em até 30 minutos, com o mesmo avião. A posição ao vivo não some ao fechar. O aviso de versão nova só aparece fora de um voo.      |
 | 1.4.1  | 24/12/2026 | Correção: com o MSFS 2024 ainda carregando, o rastreador às vezes não percebia que o simulador tinha ligado (o diagnóstico dizia SimConnect desligado e o voo subia sem o nome do simulador). O diagnóstico vai ao site na hora em que o simulador liga ou fecha.                                                                |
 | 1.4.0  | 24/12/2026 | Diagnóstico: ao abrir, a cada 5 minutos e logo depois de um erro, manda ao site como está (versão, SimConnect, fila, voo em andamento, Windows, pasta Community e os últimos 20 erros, só o texto). No site, **Rastreador › Diagnóstico** mostra as verificações com o que fazer.                                                |
@@ -41,8 +42,8 @@ Se o antivírus acusar o rastreador, é alarme falso (o programa não tem assina
 | 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo.                                                                                                                                                                                                                                  |
 | 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste.                                                                                                                                                                                                                            |
 
-Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.5.0 é:
+Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.6.0 é:
 
 ```
-5e5e5d443203fddcf9deb85fb532817dcc81034b5060c0202f2ef1c85ce068d3
+f81aed18fb2ede7dbd5199f5eb8f4c1d07ad29adc9e3a2f6bdb2047520d6868a
 ```
