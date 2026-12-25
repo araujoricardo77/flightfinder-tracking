@@ -23,7 +23,7 @@ Precisa do Windows 10 ou 11 de 64 bits. Não funciona no Xbox nem no PS5.
 
 ## Atualizar
 
-1. Clique com o botão direito no ícone do rastreador (perto do relógio) e escolha **Sair**.
+1. Clique com o botão direito no ícone do rastreador (perto do relógio) e escolha **Sair**. Prefira atualizar fora de um voo (a 1.5.0 aguenta a troca no meio do voo; as anteriores perdem a origem).
 2. Descompacte o .zip novo por cima da pasta antiga (escolha **Substituir**). Vindo da 1.2.0 ou antes, pode apagar o `.exe` antigo e usar uma pasta nova.
 3. Abra o `FlightFinderRastreador.exe`. O pareamento continua; não precisa parear de novo.
 
@@ -33,6 +33,7 @@ Se o antivírus acusar o rastreador, é alarme falso (o programa não tem assina
 
 | Versão | Data       | O que mudou                                                                                                                                                                                                                                                                                                                      |
 | ------ | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.5.0  | 25/12/2026 | Voo retomado: guarda o voo a cada 20 segundos e, se o rastreador fechar no meio do voo (sair, atualizar, Windows reiniciar ou simulador fechar), continua de onde parou ao ser aberto de novo em até 30 minutos, com o mesmo avião. A posição ao vivo não some ao fechar. O aviso de versão nova só aparece fora de um voo.      |
 | 1.4.1  | 24/12/2026 | Correção: com o MSFS 2024 ainda carregando, o rastreador às vezes não percebia que o simulador tinha ligado (o diagnóstico dizia SimConnect desligado e o voo subia sem o nome do simulador). O diagnóstico vai ao site na hora em que o simulador liga ou fecha.                                                                |
 | 1.4.0  | 24/12/2026 | Diagnóstico: ao abrir, a cada 5 minutos e logo depois de um erro, manda ao site como está (versão, SimConnect, fila, voo em andamento, Windows, pasta Community e os últimos 20 erros, só o texto). No site, **Rastreador › Diagnóstico** mostra as verificações com o que fazer.                                                |
 | 1.3.0  | 23/12/2026 | Vem em pasta (menos alarme falso de antivírus). Avisa quando sai versão nova. A janela mostra qual voo de Meus voos o site acha que você está voando e ganha o botão **Ler os meus cenários**. A posição ao vivo leva o destino do plano do SimBrief. O voo vai com o ponto exato do toque, para o **Pouso em detalhe** do site. |
@@ -40,8 +41,8 @@ Se o antivírus acusar o rastreador, é alarme falso (o programa não tem assina
 | 1.1.0  | 23/12/2026 | Passa para o .NET 10 e fica menor (46 MB). O token e os voos guardados no PC continuam valendo.                                                                                                                                                                                                                                  |
 | 1.0.0  | 23/12/2026 | Primeira versão: pareamento, registro do voo, toque no pouso, trilha, posição ao vivo e voo de teste.                                                                                                                                                                                                                            |
 
-Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.4.1 é:
+Para conferir se o arquivo chegou inteiro, o SHA-256 do `FlightFinderRastreador-win-x64.zip` 1.5.0 é:
 
 ```
-9b14605fc6c2f757e4382dd3b3211a751a7eeccb030c939c5ff1bae6e47780a2
+5e5e5d443203fddcf9deb85fb532817dcc81034b5060c0202f2ef1c85ce068d3
 ```
